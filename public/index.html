@@ -83,58 +83,101 @@
 
             <div class="project-grid">
 
-                <!-- proyecto 1 -->
-                <div class="project-card project-1">
+                <!-- LKD-CMS -->
+                <div class="project-card project-cms">
                     <div class="project-contenido">
 
                         <div class="project-cont-img">
-                            <div class="project-img">
-                                <img src="images/video-grent.gif" alt="Proyecto 1">
+                            <div class="project-img project-img-placeholder">
+                                <span>LKD-CMS</span>
                             </div>
                         </div>
                         <div class="project-detalles">
                             <div class="project-titulo">
-                                <img src="images/GRENT-BLANCO.png" alt="Logo">
-                                <span>Grent app</span>
+                                LKD-CMS
                             </div>
                             <div class="project-tecnologias">
-
-                                <div class="project-item">
-                                    <img src="images/ic_java_rounded.svg" alt="Logo">
-                                    <p>Java</p>
+                                <div class="project-item" title="Python">
+                                    <img src="images/ic_python_rounded.svg" alt="Logo de Python">
+                                    <p>Python</p>
                                 </div>
-                                <div class="project-item">
-                                    <img src="images/ic_android_rounded.svg" alt="Logo">
-                                    <p>Android studio</p>
+                                <div class="project-item" title="Django">
+                                    <img src="images/ic_django_rounded.svg" alt="Logo de Django">
+                                    <p>Django</p>
                                 </div>
-                                <div class="project-item">
-                                    <img src="images/ic_firebase_rounded.svg" alt="Logo">
-                                    <p>Firebase</p>
+                                <div class="project-item" title="MySQL">
+                                    <img src="images/ic_mysql_rounded.svg" alt="Logo de MySQL">
+                                    <p>MySQL</p>
                                 </div>
-
+                                <div class="project-item" title="Docker">
+                                    <img src="images/ic_docker_rounded.svg" alt="Logo de Docker">
+                                    <p>Docker</p>
+                                </div>
                             </div>
                             <p>
-                                Aplicación móvil para gestión de arriendo de productos
-                                desarrollada con Android Studio (Java) e integrada con Firebase.
-                                La aplicación permite a los usuarios registrar y consultar arriendos,
-                                utilizando una base de datos no relacional
-                                en la nube de Firestore. Además, incorpora Firebase Authentication para el inicio de
-                                sesión.
+                                CMS propio para pymes hecho con Django 5.2: páginas con editor de diseños y widgets,
+                                y módulos que se activan según el negocio (productos, ventas, inventario, reservas,
+                                arriendos, pagos y despachos). Corre en Docker con gunicorn, MySQL y Caddy como proxy
+                                HTTPS, tiene autenticación en dos pasos, tests y despliegue continuo con GitHub Actions.
                             </p>
-                        </div>
-                        <div class="project-cont-img-fondo">
-                            <img src="images/GRENT-BLANCO.png" alt="Logo">
                         </div>
                     </div>
                     <div class="project-boton">
-                        <a href="#">
-                            <div class="boton-expand">Ver proyecto</div>
+                        <a href="#" title="Repositorio privado">
+                            <div class="boton-expand">Repositorio privado</div>
                             <i class='bx bx-lock-alt'></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- proyecto 2 -->
+                <!-- Grent (Flutter) -->
+                <div class="project-card project-1">
+                    <div class="project-contenido">
+
+                        <div class="project-cont-img">
+                            <div class="project-img">
+                                <img src="images/video-grent.gif" alt="Demostración de Grent app">
+                            </div>
+                        </div>
+                        <div class="project-detalles">
+                            <div class="project-titulo">
+                                <img src="images/GRENT-BLANCO.png" alt="Logo de Grent">
+                                <span>Grent app</span>
+                            </div>
+                            <div class="project-tecnologias">
+                                <div class="project-item" title="Flutter">
+                                    <img src="images/ic_flutter_rounded.svg" alt="Logo de Flutter">
+                                    <p>Flutter</p>
+                                </div>
+                                <div class="project-item" title="Dart">
+                                    <img src="images/ic_dart_rounded.svg" alt="Logo de Dart">
+                                    <p>Dart</p>
+                                </div>
+                                <div class="project-item" title="Firebase">
+                                    <img src="images/ic_firebase_rounded.svg" alt="Logo de Firebase">
+                                    <p>Firebase</p>
+                                </div>
+                            </div>
+                            <p>
+                                Aplicación para gestionar arriendos de productos. Nació en Android nativo (Java/XML) y
+                                la migré a Flutter para que funcione en Android e iOS con un solo código. Usa Riverpod
+                                para el estado, go_router para la navegación y Firebase (Authentication, Firestore y
+                                Cloud Messaging), y suma desbloqueo con huella, gráficos y comprobantes en PDF.
+                            </p>
+                        </div>
+                        <div class="project-cont-img-fondo">
+                            <img src="images/GRENT-BLANCO.png" alt="">
+                        </div>
+                    </div>
+                    <div class="project-boton">
+                        <a href="#" title="Repositorio privado">
+                            <div class="boton-expand">Repositorio privado</div>
+                            <i class='bx bx-lock-alt'></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PMS hotelero -->
                 <div class="project-card project-2">
                     <div class="project-contenido">
 
@@ -179,7 +222,46 @@
                     </div>
                 </div>
 
-                <!-- proyecto 3 -->
+                <!-- Gublobar -->
+                <div class="project-card project-gublobar">
+                    <div class="project-contenido">
+
+                        <div class="project-cont-img">
+                            <div class="project-img project-img-placeholder">
+                                <img src="images/gublobar-logo.png" alt="Logo de Gublobar">
+                            </div>
+                        </div>
+                        <div class="project-detalles">
+                            <div class="project-titulo">
+                                Gublobar
+                            </div>
+                            <div class="project-tecnologias">
+                                <div class="project-item" title="C#">
+                                    <img src="images/ic_csharp_rounded.svg" alt="Logo de C#">
+                                    <p>C#</p>
+                                </div>
+                                <div class="project-item" title=".NET 8 (WPF)">
+                                    <img src="images/ic_dotnet_rounded.svg" alt="Logo de .NET">
+                                    <p>.NET / WPF</p>
+                                </div>
+                            </div>
+                            <p>
+                                Barra flotante para Windows hecha en WPF (.NET 8): accesos directos con arrastrar y
+                                soltar, notas adhesivas con atajos globales, control de brillo por monitor (DDC/CI y
+                                WMI) e integración con la API de Steam para ver qué amigos están conectados y a qué
+                                juegan. El ícono puede ser una mascota animada que reacciona al cursor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="project-boton">
+                        <a href="#" title="Repositorio privado">
+                            <div class="boton-expand">Repositorio privado</div>
+                            <i class='bx bx-lock-alt'></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tienda Django -->
                 <div class="project-card project-5">
                     <div class="project-contenido">
 
@@ -218,7 +300,58 @@
                     </div>
                 </div>
 
-                <!-- proyecto 4 -->
+                <!-- Flores para vos -->
+                <div class="project-card project-flores">
+                    <div class="project-contenido">
+
+                        <div class="project-cont-img">
+                            <div class="project-img">
+                                <img src="images/flores-para-vos.png" alt="Captura de Flores para vos">
+                            </div>
+                        </div>
+                        <div class="project-detalles">
+                            <div class="project-titulo">
+                                Flores para vos
+                            </div>
+                            <div class="project-tecnologias">
+                                <div class="project-item" title="React">
+                                    <img src="images/ic_react_rounded.svg" alt="Logo de React">
+                                    <p>React</p>
+                                </div>
+                                <div class="project-item" title="JavaScript">
+                                    <img src="images/ic_javascript_rounded.svg" alt="Logo de JavaScript">
+                                    <p>JavaScript</p>
+                                </div>
+                                <div class="project-item" title="Firebase">
+                                    <img src="images/ic_firebase_rounded.svg" alt="Logo de Firebase">
+                                    <p>Firebase</p>
+                                </div>
+                            </div>
+                            <p>
+                                Página para escribirle un mensaje a alguien especial y regalarle flores amarillas:
+                                se elige un diseño y se comparte con un código QR. Es 100% estática, el mensaje viaja
+                                codificado en la propia URL, sin servidor ni base de datos. Hecha con React + Vite y
+                                publicada en Firebase Hosting.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="project-cont-btn">
+                        <div class="project-btn btn-2">
+                            <div class="btn-msj btn-msj-2">Ver código</div>
+                            <a href="https://github.com/LKOD2/FLORES-PARA-VOS" target="_blank">
+                                <i class="bi bi-code-square"></i>
+                            </a>
+                        </div>
+                        <div class="project-btn btn-1">
+                            <div class="btn-msj btn-msj-1">Ver preview</div>
+                            <a href="https://floresparavos.web.app/" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel page -->
                 <div class="project-card project-3">
                     <div class="project-contenido">
 
@@ -272,7 +405,7 @@
                     </div>
                 </div>
 
-                <!-- proyecto 5 -->
+                <!-- Mi portfolio -->
                 <div class="project-card project-4">
                     <div class="project-contenido">
 
@@ -361,6 +494,10 @@
                             <img src="images/ic_java_rounded.svg" alt="Logo">
                             <p>Java</p>
                         </div>
+                        <div class="skill-item" title="C#">
+                            <img src="images/ic_csharp_rounded.svg" alt="Logo de C#">
+                            <p>C#</p>
+                        </div>
                     </div>
                 </div>
 
@@ -383,6 +520,14 @@
                         <div class="skill-item" title="Android Studio">
                             <img src="images/ic_android_rounded.svg" alt="Logo">
                             <p>Android studio</p>
+                        </div>
+                        <div class="skill-item" title="Flutter">
+                            <img src="images/ic_flutter_rounded.svg" alt="Logo de Flutter">
+                            <p>Flutter</p>
+                        </div>
+                        <div class="skill-item" title="Docker">
+                            <img src="images/ic_docker_rounded.svg" alt="Logo de Docker">
+                            <p>Docker</p>
                         </div>
                     </div>
                 </div>
