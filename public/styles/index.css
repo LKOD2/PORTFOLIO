@@ -365,6 +365,52 @@ body.colorful .btn-colorful i {
     border-radius: 50%;
 }
 
+/* Escena 3D (js/hero3d.js) en lugar de la foto */
+.cont-image.hero-3d {
+    width: clamp(260px, 34vw, 440px);
+    max-width: none;
+    border-radius: 0;
+    overflow: visible;
+    box-shadow: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+
+    canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* Brillo detrás del núcleo; si no hay WebGL queda como un círculo de color */
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 22%;
+        border-radius: 50%;
+        background: radial-gradient(circle at 35% 30%, var(--color-resalte-2), var(--color-resalte) 70%);
+        filter: blur(40px);
+        opacity: 0.35;
+        transition: opacity 0.8s, inset 0.8s, filter 0.8s;
+    }
+
+    &:not(.listo)::before {
+        inset: 25%;
+        filter: blur(4px);
+        opacity: 0.9;
+    }
+
+    canvas {
+        opacity: 0;
+        transition: opacity 0.8s;
+    }
+
+    &.listo canvas {
+        opacity: 1;
+    }
+}
+
 @keyframes fadeIn {
     from {
         opacity: 0;
